@@ -4,9 +4,11 @@
 
 Thank you for purchasing the Electricity Network Kit, your support is really appreciated! <3
 
-This wiki will show how to create acors which can be connected to an electrical network, which can consume, transmit and produce electricity.
+This wiki will show how to create actors which can be connected to an electrical network, which can consume, transmit and produce electricity.
 
+[Showcase Video](https://youtu.be/MOGjaTkTKLs)
 
 Suggested first step:
 
 [Starting Out](https://github.com/Theuntextured/electric-network-kit/wiki/Starting-out)
+
