@@ -6,7 +6,7 @@ Thank you for purchasing the Electricity Network Kit, your support is really app
 
 This wiki will show how to create actors which can be connected to an electrical network, which can consume, transmit and produce electricity.
 
-[Showcase Video](https://youtu.be/MOGjaTkTKLs)
+[Showcase Video](https://youtu.be/TJjiGjGuzEs)
 
 Suggested first step:
 
