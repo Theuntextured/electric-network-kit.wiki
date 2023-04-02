@@ -1,4 +1,4 @@
-# Electricity Network Kit Wiki
+# Electric Power Network Kit Wiki
 
 ![ElectricityNEtworkKit Thumbnail Github](https://user-images.githubusercontent.com/69459631/207585030-f9072e28-f925-4e8c-97c8-681366de2cfb.png)
 
