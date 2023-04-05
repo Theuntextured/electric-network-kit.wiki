@@ -6,6 +6,8 @@ Thank you for purchasing the Electric Power Network Kit, your support is really 
 
 This wiki will show how to create actors which can be connected to an electrical network, which can consume, transmit and produce electricity.
 
+[Marketplace Link](https://www.unrealengine.com/marketplace/en-US/product/8d2af78a8f3f4d28a7040a2ad10d22b0)
+
 [Showcase Video](https://youtu.be/TJjiGjGuzEs)
 
 Suggested first step:
