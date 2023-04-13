@@ -5,7 +5,7 @@ _14th April 2023_
 * Actors are no longer required to use tick to generate or consume power
 * Power level updates are handled by an event dispatcher and an event
 * Connection points no longer store energy
-* Removed debug mode due to limited use with the current system
+* Adjusted debug mode
 * The save system will no longer save any data about the connectors since there is no more data to save
 * (Content Example) Power generation and consumption for the content examples have been changed
 
