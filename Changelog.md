@@ -6,6 +6,7 @@ _14th April 2023_
 * Power level updates are handled by an event dispatcher and an event
 * Connection points no longer store energy
 * Adjusted debug mode
+* Added the ability to toggle debug mode during runtime using a button in the details panel
 * The save system will no longer save any data about the connectors since there is no more data to save
 * (Content Example) Power generation and consumption for the content examples have been changed
 
