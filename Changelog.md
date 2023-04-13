@@ -1,3 +1,13 @@
+# V 5.0.3
+_14th April 2023_
+* Overhauled the method of energy transfer
+* Producers no longer use tick
+* Actors are no longer required to use tick to generate or consume power
+* Power level updates are handled by an event dispatcher and an event
+* Connection points no longer store energy
+* Removed debug mode due to limited use with the current system
+* (Content Example) Power generation and consumption for the content examples have been changed
+
 # V 5.0.2 
 _5th March 2023_
 * Added maximum transfer rate
