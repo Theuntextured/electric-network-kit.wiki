@@ -1,3 +1,9 @@
+# V 5.0.4
+_24th July 2023_
+* Fixed a bug where changing the power generated to a lower value would not update consumers to consume less
+* Added a keybind (R) to toggle debug mode
+* Added a built demo to the [code](https://github.com/Theuntextured/electric-network-kit) page.
+
 # V 5.0.3
 _14th April 2023_
 * Overhauled the method of energy transfer
